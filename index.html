@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CutFour — four-bar cut desk</title>
+  <meta name="description" content="Four live-instrument bars that thin the pocket so the next section can slam. Then it returns." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+<main>
+  <p class="eyebrow">WorkinWithAI · live chairs</p>
+  <h1>CutFour</h1>
+  <p class="lead">Four-bar cut desk. Loops stay fat and never break. Session players write four live bars that thin the pocket — kit dies, bass holds, half-time, stop-hit — so the next section can slam. Live piano, upright, nylon, kit, trumpet, violin. Not a lift. Not a tag. Not a pre-chorus.</p>
+  <p class="status" id="status">Tap to start audio…</p>
+  <div class="controls">
+    <label>BPM <input type="number" id="bpm" min="60" max="180" value="96" /></label>
+    <label>Key <select id="key"></select></label>
+    <label>Chords <input type="text" id="chords" value="Am F C G" /></label>
+  </div>
+  <p class="eyebrow">Groove</p>
+  <div class="row" id="grooves"></div>
+  <p class="eyebrow">Cut</p>
+  <div class="row" id="recipes"></div>
+  <p class="eyebrow">Form · pocket 1–4 · cut 5–8</p>
+  <div class="bars" id="bars"></div>
+  <div class="chairs" id="chairs"></div>
+  <h2>Punch list</h2>
+  <pre id="punch"></pre>
+  <p class="note">iOS silent switch mutes Web Audio. Hardware MIDI keyboard supported when unlocked (demo is free).</p>
+</main>
+<div class="dock">
+  <button id="playA">A · Pocket loop</button>
+  <button id="playB">B · Pocket + cut</button>
+  <button id="play8">8 · Cut only</button>
+  <button class="ghost" id="stop">Stop</button>
+  <button class="ghost" id="copy">Copy punch</button>
+  <button class="ghost" id="wav">WAV</button>
+  <button class="ghost" id="mid">MIDI</button>
+</div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
